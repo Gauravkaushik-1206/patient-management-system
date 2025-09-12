@@ -1,0 +1,15 @@
+// Status: 200, time: 842ms, size: 149 B
+### Create a new Patient entity
+POST http://localhost:4000/patients HTTP/1.1
+content-type: application/json
+date: Fri, 12 Sep 2025 20:15:21 GMT
+transfer-encoding: chunked
+
+{
+  "id": "e6d210f4-4994-4f6c-8a33-b6ee490c89c1",
+  "name": "John Doe12",
+  "email": "test12@example.com",
+  "address": "123 main street",
+  "dateOfBirth": "1995-09-09"
+}
+>> /Users/gaurav/Downloads/Projects/patient-managament/.idea/httpClient/09-13/Create a new Patient entity/2025-09-13T014521.json

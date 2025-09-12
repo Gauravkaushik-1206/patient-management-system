@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/billing-service/demo.iml" filepath="$PROJECT_DIR$/billing-service/demo.iml" />
       <module fileurl="file://$PROJECT_DIR$/patient-managament.iml" filepath="$PROJECT_DIR$/patient-managament.iml" />
+      <module fileurl="file://$PROJECT_DIR$/patient-service/patient-service.iml" filepath="$PROJECT_DIR$/patient-service/patient-service.iml" />
     </modules>
   </component>
 </project>

@@ -1,0 +1,12 @@
+// Status: 400, time: 110ms, size: 34 B
+### Create a new Patient entity
+POST http://localhost:4000/patients HTTP/1.1
+connection: close
+content-type: application/json
+date: Fri, 12 Sep 2025 20:15:42 GMT
+transfer-encoding: chunked
+
+{
+  "Message": "Email already exists"
+}
+>> /Users/gaurav/Downloads/Projects/patient-managament/.idea/httpClient/09-13/Create a new Patient entity/2025-09-13T014542.json
